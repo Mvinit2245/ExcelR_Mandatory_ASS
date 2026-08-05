@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Properties</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff5f6d,#7b4397);
+    padding:30px;
+}
+
+h2{
+    color:white;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.demo{
+    width:170px;
+    height:120px;
+    border:2px solid #333;
+    background:linear-gradient(to bottom,#ffd54f,#ff7043);
+    display:flex;
+    margin-bottom:20px;
+}
+
+.box{
+    width:30px;
+    height:30px;
+    background:deepskyblue;
+    border:1px solid black;
+    text-align:center;
+    line-height:30px;
+    font-size:12px;
+}
+
+/* justify-content */
+.start{
+    justify-content:flex-start;
+}
+
+.end{
+    justify-content:flex-end;
+}
+
+.center{
+    justify-content:center;
+}
+
+.space-between{
+    justify-content:space-between;
+}
+
+.space-around{
+    justify-content:space-around;
+}
+
+.space-evenly{
+    justify-content:space-evenly;
+}
+
+/* align-items */
+.align-center{
+    align-items:center;
+}
+
+.align-end{
+    align-items:flex-end;
+}
+
+.column{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.wrap{
+    flex-wrap:wrap;
+}
+
+.grow .box:nth-child(2){
+    flex-grow:2;
+}
+
+.shrink .box:nth-child(2){
+    flex-shrink:3;
+}
+
+.basis .box:nth-child(2){
+    flex-basis:80px;
+}
+
+.order .box:nth-child(1){
+    order:3;
+}
+.order .box:nth-child(2){
+    order:1;
+}
+.order .box:nth-child(3){
+    order:2;
+}
+
+p{
+    text-align:center;
+    color:white;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+</style>
+</head>
+<body>
+
+<h2>Flexbox Properties</h2>
+
+<div class="container">
+
+<div>
+<p>flex-start</p>
+<div class="demo start">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>flex-end</p>
+<div class="demo end">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>center</p>
+<div class="demo center">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>space-between</p>
+<div class="demo space-between">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>space-around</p>
+<div class="demo space-around">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>space-evenly</p>
+<div class="demo space-evenly">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>align-items:center</p>
+<div class="demo align-center">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>align-items:end</p>
+<div class="demo align-end">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>flex-direction:column</p>
+<div class="demo column">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>flex-wrap</p>
+<div class="demo wrap">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+<div class="box">6</div>
+</div>
+</div>
+
+<div>
+<p>flex-grow</p>
+<div class="demo grow">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>flex-shrink</p>
+<div class="demo shrink">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>flex-basis</p>
+<div class="demo basis">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+<div>
+<p>order</p>
+<div class="demo order">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

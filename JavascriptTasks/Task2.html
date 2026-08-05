@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulb Using DOM</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ffffff;
+}
+
+.container{
+    text-align:center;
+}
+
+#bulb{
+    width:250px;
+    height:250px;
+    border:3px solid black;
+    border-radius:50%;
+    background:white;
+    margin:auto;
+    transition:0.5s;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+button{
+    width:70px;
+    height:120px;
+    font-size:25px;
+    margin:10px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div id="bulb"></div>
+
+    <div class="buttons">
+        <button onclick="bulbOn()">ON</button>
+        <button onclick="bulbOff()">OFF</button>
+    </div>
+
+</div>
+
+<script>
+
+function bulbOn()
+{
+    let color = prompt("Enter bulb color (red, green, blue, yellow, pink, orange...)");
+
+    if(color != null && color != "")
+    {
+        document.getElementById("bulb").style.background = color;
+        document.getElementById("bulb").style.boxShadow = "0 0 40px " + color;
+    }
+}
+
+function bulbOff()
+{
+    document.getElementById("bulb").style.background = "white";
+    document.getElementById("bulb").style.boxShadow = "none";
+}
+
+</script>
+
+</body>
+</html>
